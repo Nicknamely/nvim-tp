@@ -1,6 +1,6 @@
 vim.pack.add({ "https://github.com/nvim-mini/mini.nvim" })
 
-require("mini.pairs").setup()
+-- require("mini.pairs").setup()
 require("mini.surround").setup({
 	mappings = {
 		add = "gsa", -- Add surrounding in Normal and Visual modes
