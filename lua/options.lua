@@ -45,7 +45,7 @@ vim.o.clipboard = "unnamedplus"
 -- end)
 
 -- Files
-vim.opt.swapfile = false -- do not create a swapfile
+vim.opt.swapfile = true -- do not create a swapfile
 vim.o.undofile = true
 
 -- Search
@@ -56,7 +56,7 @@ vim.opt.incsearch = true --show matches as you type
 
 -- Timing
 vim.o.updatetime = 250
-vim.o.timeoutlen = 300
+vim.o.timeoutlen = 1000
 
 -- Splits
 vim.o.splitright = true
