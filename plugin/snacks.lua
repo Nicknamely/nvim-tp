@@ -49,6 +49,7 @@ map("n", "<leader>gL", function() Snacks.picker.git_log_line() end, { desc = "Gi
 map("n", "<leader>gf", function() Snacks.picker.git_log_file() end, { desc = "Git logs file" })
 map("n", "<leader>gs", function() Snacks.picker.git_status() end, { desc = "Git Status" })
 map("n", "<leader>gS", function() Snacks.picker.git_stash() end, { desc = "Git Stash" })
+map("n", "<leader>gu", function() Snacks.lazygit.open() end, { desc = "Git UI" })
 
 map("n", "<leader>q", function() Snacks.picker.qflist() end, { desc = "quickfix" })
 
