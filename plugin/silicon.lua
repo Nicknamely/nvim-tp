@@ -95,9 +95,9 @@ silicon.setup({
 			filetype = "text"
 		end
 
-		local timestamp = os.date("%Y-%m-%d_%H-%M-%S")
+		local timestamp = os.date("%y%m%d_%H%M%S")
 
-		return string.format("%s/%s_%s.png", dir, timestamp, filetype)
+		return string.format("%s/%s_%s.png",dir, timestamp, filetype)
 	end,
 	-- here a function is used to create a file in the current directory
 	-- output = function()
