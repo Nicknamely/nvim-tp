@@ -44,7 +44,7 @@ vim.o.clipboard = "unnamedplus"
 vim.o.undofile = true
 
 -- Sessions
-vim.opt.sessionoptions:remove({ "terminal" }) -- don't restore terminal buffers
+vim.opt.sessionoptions:append("terminal") -- restore terminal buffers where possible
 
 -- Search
 vim.o.ignorecase = true
