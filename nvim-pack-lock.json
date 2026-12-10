@@ -9,7 +9,7 @@
       "src": "https://github.com/Saghen/blink.lib"
     },
     "conform.nvim": {
-      "rev": "3b3a6a296e1bb25ae31d7f41db53be7913a3ed82",
+      "rev": "a4938f667f36de219b97becb363c6d2296150ef2",
       "src": "https://github.com/stevearc/conform.nvim"
     },
     "diffview.nvim": {
@@ -45,11 +45,11 @@
       "src": "https://github.com/oclay1st/maven.nvim"
     },
     "mini.nvim": {
-      "rev": "98b42cdb64ca6ab36ec4f5a623f983a9fd579a96",
+      "rev": "040748f045a874174257a79a5cb3ac3e4d74e3bf",
       "src": "https://github.com/nvim-mini/mini.nvim"
     },
     "neogit": {
-      "rev": "08e2f8f47de81ec9936633008ae6bbd9327a5fc5",
+      "rev": "0c367e58fd263505b97659343bbaa66abc0e6515",
       "src": "https://github.com/NeogitOrg/neogit"
     },
     "nui.nvim": {
@@ -61,7 +61,7 @@
       "src": "https://codeberg.org/mfussenegger/nvim-dap"
     },
     "nvim-dap-view": {
-      "rev": "bfaf50b3f513f78d8ab3e5fe02128dda05be4945",
+      "rev": "9006e21a7a7fe6e9d9f2543e714f49a829a729d1",
       "src": "https://github.com/igorlfs/nvim-dap-view",
       "version": "1.0.0 - 2.0.0"
     },
@@ -82,12 +82,12 @@
       "src": "https://github.com/michaelrommel/nvim-silicon"
     },
     "nvim-treesitter": {
-      "rev": "5cd21b87616e532f40c0dea11ec35b42e3301d17",
+      "rev": "a7250f678e38943f12cd72c6d962ad564626c0aa",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter",
       "version": "'main'"
     },
     "nvim-web-devicons": {
-      "rev": "55ded669f2adc8bbf486a2f1a4c27e25d67f0e5e",
+      "rev": "ff24e6b2dca4468aceb55418aa6938273dadb8eb",
       "src": "https://github.com/nvim-tree/nvim-web-devicons"
     },
     "persistence.nvim": {
@@ -99,7 +99,7 @@
       "src": "https://github.com/MeanderingProgrammer/render-markdown.nvim"
     },
     "snacks.nvim": {
-      "rev": "882c996cf28183f4d63640de0b4c02ec886d01f2",
+      "rev": "e620d0144be6c3fba16026e94a98d4a56d56f1d1",
       "src": "https://github.com/folke/snacks.nvim"
     },
     "typst-preview.nvim": {
@@ -117,10 +117,6 @@
     "vim-dadbod-ui": {
       "rev": "0295f0360f9f6eace055a4897e1b288ac1a6722d",
       "src": "https://github.com/kristijanhusak/vim-dadbod-ui"
-    },
-    "vim-tmux-navigator": {
-      "rev": "fb217852efb294a50a10507fc8d53709696b6e23",
-      "src": "https://github.com/christoomey/vim-tmux-navigator"
     }
   }
 }

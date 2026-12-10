@@ -24,13 +24,6 @@ map.set("n", "<leader>bo", function()
 	Snacks.bufdelete.other()
 end, { desc = "Delete Other Buffers" })
 
--- Tmux
-map.set("n", "<C-h>", "<cmd>TmuxNavigateLeft<CR>", { desc = "Go to left pane" })
-map.set("n", "<C-j>", "<cmd>TmuxNavigateDown<CR>", { desc = "Go to lower pane" })
-map.set("n", "<C-k>", "<cmd>TmuxNavigateUp<CR>", { desc = "Go to upper pane" })
-map.set("n", "<C-l>", "<cmd>TmuxNavigateRight<CR>", { desc = "Go to right pane" })
-map.set("n", "<C-\\>", "<cmd>TmuxNavigatePrevious<CR>", { desc = "Go to previous pane" })
-
 -- Session
 map.set("n", "<leader>qs", function()
 	require("persistence").load()
