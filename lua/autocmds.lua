@@ -13,7 +13,7 @@ vim.api.nvim_create_autocmd("TextYankPost", {
 	desc = "Highlight when yanking (copying) text",
 	group = vim.api.nvim_create_augroup("highlight-yank", { clear = true }),
 	callback = function()
-		vim.hl.on_yank()
+		vim.hl.hl_op()
 	end,
 })
 
@@ -68,7 +68,7 @@ vim.api.nvim_create_autocmd("LspDetach", {
 	desc = "Clear LSP highlights when a client detaches",
 	callback = function(event)
 		vim.lsp.util.buf_clear_references(event.buf)
-		vim.api.nvim_clear_autocmds({ group = lsp_highlight, buffer = event.buf })
+		vim.api.nvim_clear_autocmds({ group = lsp_highlight, buf = event.buf })
 	end,
 })
 
@@ -110,14 +110,14 @@ vim.api.nvim_create_autocmd("LspAttach", {
 		-- Document highlight on cursor hold
 		if client:supports_method("textDocument/documentHighlight", event.buf) then
 			-- Clear first so multi-client buffers don't stack duplicate handlers.
-			vim.api.nvim_clear_autocmds({ group = lsp_highlight, buffer = event.buf })
+			vim.api.nvim_clear_autocmds({ group = lsp_highlight, buf = event.buf })
 			vim.api.nvim_create_autocmd({ "CursorHold", "CursorHoldI" }, {
-				buffer = event.buf,
+				buf = event.buf,
 				group = lsp_highlight,
 				callback = vim.lsp.buf.document_highlight,
 			})
 			vim.api.nvim_create_autocmd({ "CursorMoved", "CursorMovedI" }, {
-				buffer = event.buf,
+				buf = event.buf,
 				group = lsp_highlight,
 				callback = vim.lsp.buf.clear_references,
 			})
