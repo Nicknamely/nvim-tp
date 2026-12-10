@@ -6,6 +6,7 @@ Snacks.setup({
 
 	bigfile = { enabled = true },
 	indent = { enabled = true },
+  input={enabled = true},
 	toggle = { map = Snacks.keymap.set },
 
 	picker = {
