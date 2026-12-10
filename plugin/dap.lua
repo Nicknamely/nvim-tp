@@ -27,14 +27,3 @@ require("dap-view").setup({
     -- },
 })
 
-vim.keymap.set("n", "<F5>", "<cmd>DapNew<cr>", { desc = "Debug: Start new session" })
-vim.keymap.set("n", "<leader>dc", dap.continue, { desc = "Debug: Continue" })
-vim.keymap.set("n", "<leader>dt", dap.terminate, { desc = "Debug: Terminate" })
-
-vim.keymap.set("n", "<leader>db", dap.toggle_breakpoint, { desc = "Debug: Toggle breakpoint" })
-
-vim.keymap.set("n", "<leader>di", dap.step_into, { desc = "Debug: Step into" })
-vim.keymap.set("n", "<leader>do", dap.step_over, { desc = "Debug: Step over" })
-vim.keymap.set("n", "<leader>dO", dap.step_out, { desc = "Debug: Step out" })
-
-vim.keymap.set("n", "<leader>dv", "<cmd>DapViewToggle<cr>", { desc = "Debug: Open UI" })

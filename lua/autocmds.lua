@@ -107,14 +107,6 @@ vim.api.nvim_create_autocmd("LspAttach", {
 
 		client.server_capabilities.semanticTokensProvider = nil
 
-		-- better grr
-		vim.keymap.set("n", "grr", function()
-			require("snacks").picker.lsp_references()
-		end, {
-			buffer = event.buf,
-			desc = "Goto references",
-		})
-
 		-- Document highlight on cursor hold
 		if client:supports_method("textDocument/documentHighlight", event.buf) then
 			-- Clear first so multi-client buffers don't stack duplicate handlers.
@@ -129,12 +121,6 @@ vim.api.nvim_create_autocmd("LspAttach", {
 				group = lsp_highlight,
 				callback = vim.lsp.buf.clear_references,
 			})
-		end
-		-- Inlay hints toggle
-		if client:supports_method("textDocument/inlayHint", event.buf) then
-			vim.keymap.set("n", "<leader>uh", function()
-				vim.lsp.inlay_hint.enable(not vim.lsp.inlay_hint.is_enabled({ bufnr = event.buf }))
-			end, { buffer = event.buf, desc = "Toggle inlay hints" })
 		end
 	end,
 })

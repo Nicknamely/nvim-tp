@@ -1,0 +1,71 @@
+local Snacks = require("snacks")
+
+local map = Snacks.keymap
+
+-- Format
+map.set({ "n", "x" }, "<leader>cf", function()
+	local range = vim.fn.mode():find("[vV\22]") and { vim.fn.line("v"), vim.fn.line(".") } or nil
+	require("conform").format({ async = true, range = range })
+end, { desc = "Format buffer/selection" })
+
+-- LSP
+map.set("n", "<leader>sr", function()
+	Snacks.picker.lsp_references()
+end, { lsp = { method = "textDocument/references" }, desc = "LSP references" })
+map.set("n", "<leader>ss", function()
+	Snacks.picker.lsp_symbols()
+end, { lsp = { method = "textDocument/documentSymbol" }, desc = "Document symbols" })
+map.set("n", "<leader>sS", function()
+	Snacks.picker.lsp_workspace_symbols()
+end, { lsp = { method = "workspace/symbol" }, desc = "Workspace symbols" })
+
+Snacks.toggle.inlay_hints():map("<leader>uh", { lsp = { method = "textDocument/inlayHint" } })
+
+-- Debug
+map.set("n", "<F5>", "<cmd>DapNew<cr>", { desc = "Debug: Start new session" })
+map.set("n", "<leader>dc", function()
+	require("dap").continue()
+end, { desc = "Debug: Continue" })
+map.set("n", "<leader>dt", function()
+	require("dap").terminate()
+end, { desc = "Debug: Terminate" })
+map.set("n", "<leader>db", function()
+	require("dap").toggle_breakpoint()
+end, { desc = "Debug: Toggle breakpoint" })
+map.set("n", "<leader>di", function()
+	require("dap").step_into()
+end, { desc = "Debug: Step into" })
+map.set("n", "<leader>do", function()
+	require("dap").step_over()
+end, { desc = "Debug: Step over" })
+map.set("n", "<leader>dO", function()
+	require("dap").step_out()
+end, { desc = "Debug: Step out" })
+map.set("n", "<leader>dv", "<cmd>DapViewToggle<cr>", { desc = "Debug: Open UI" })
+
+-- Git
+map.set("n", "<leader>gb", function()
+	Snacks.picker.git_branches()
+end, { desc = "Git Branches" })
+map.set("n", "<leader>gl", function()
+	Snacks.picker.git_log()
+end, { desc = "Git logs" })
+map.set("n", "<leader>gL", function()
+	Snacks.picker.git_log_line()
+end, { desc = "Git logs Line" })
+map.set("n", "<leader>gf", function()
+	Snacks.picker.git_log_file()
+end, { desc = "Git logs file" })
+map.set("n", "<leader>gs", function()
+	Snacks.picker.git_status()
+end, { desc = "Git Status" })
+map.set("n", "<leader>gS", function()
+	Snacks.picker.git_stash()
+end, { desc = "Git Stash" })
+map.set("n", "<leader>gu", function()
+	Snacks.lazygit.open()
+end, { desc = "Git UI" })
+map.set("n", "<leader>gg", function()
+	require("neogit").open()
+end, { desc = "Neogit" })
+

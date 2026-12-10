@@ -57,6 +57,7 @@ require("conform").setup({
 		json = { "prettierd" },
 		jsonc = { "prettierd" },
 		xml = { "xmlformatter" },
+    python = {"ruff"}
 		-- rust = { 'rustfmt' },
 		-- Conform can also run multiple formatters sequentially
 		-- python = { "isort", "black" },

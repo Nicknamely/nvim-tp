@@ -6,6 +6,7 @@ Snacks.setup({
 
 	bigfile = { enabled = true },
 	indent = { enabled = true },
+	toggle = { map = Snacks.keymap.set },
 
 	picker = {
 		enabled = true,
@@ -91,7 +92,7 @@ Snacks.setup({
 				},
 				filter = {
 					paths = {
-						["~/Project/.archive/"] = false,
+						["~/Projects/.archive/"] = false,
 					},
 				},
 			},
