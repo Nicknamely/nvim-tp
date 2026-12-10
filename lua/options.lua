@@ -17,12 +17,7 @@ vim.o.cursorline = true
 vim.o.scrolloff = 10
 vim.o.list = true
 vim.opt.listchars = { trail = "·", nbsp = "␣", tab = "»·" }
-vim.opt.shortmess:append({
-	W = true,
-	I = true,
-	c = true,
-	C = true,
-})
+vim.opt.shortmess:append("WIcC")
 
 -- Editing
 vim.o.tabstop = 2 -- tabwidth
@@ -71,15 +66,7 @@ vim.o.pumborder = "none"
 vim.opt.wildmode = "longest:full,full"
 vim.opt.wildoptions = "pum,fuzzy" -- floating popup menu + fuzzy matching
 vim.o.wildignorecase = true -- case-insensitive file/command completion
-vim.opt.wildignore:append({
-	"*.o",
-	"*.obj",
-	"*.pyc",
-	".git/*",
-	"node_modules/*",
-	"dist/*",
-	"build/*",
-})
+vim.opt.wildignore:append("*.o,*.obj,*.pyc,.git/*,node_modules/*,dist/*,build/*")
 
 -- Diagnostics
 vim.diagnostic.config({
