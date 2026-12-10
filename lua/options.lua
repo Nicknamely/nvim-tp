@@ -1,8 +1,6 @@
 -- General
 
-vim.o.autoread = true
 vim.o.confirm = true
-vim.o.inccommand = "nosplit"
 
 -- UI
 vim.o.termguicolors = true -- colorscheme uses hex colors
@@ -35,28 +33,25 @@ vim.o.breakindent = true
 vim.o.smartindent = true -- smart auto-indent
 -- vim.opt.iskeyword:append("-") -- include - in words
 vim.opt.iskeyword:remove("_")
-vim.o.wrap = true
 vim.o.linebreak = true
 
-vim.opt.backspace = "indent,eol,start" -- better backspave behavior
 -- Clipboard
 -- vim.schedule(function()
 vim.o.clipboard = "unnamedplus"
 -- end)
 
 -- Files
-vim.opt.swapfile = true -- do not create a swapfile
 vim.o.undofile = true
+
+-- Sessions
+vim.opt.sessionoptions:remove({ "terminal" }) -- don't restore terminal buffers
 
 -- Search
 vim.o.ignorecase = true
 vim.o.smartcase = true
-vim.opt.hlsearch = true -- hightlight search matches
-vim.opt.incsearch = true --show matches as you type
 
 -- Timing
 vim.o.updatetime = 250
-vim.o.timeoutlen = 1000
 
 -- Splits
 vim.o.splitright = true
@@ -65,7 +60,6 @@ vim.o.splitbelow = true
 -- Folding
 vim.opt.foldlevel = 99
 vim.opt.foldlevelstart = 99
-vim.opt.foldenable = true
 
 -- Completion
 -- vim.opt.autocomplete = true
